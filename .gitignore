@@ -1,0 +1,11 @@
+# Dataset
+creditcard.csv
+
+# Sorted output files
+sorted_*.csv
+
+# Java compiled files
+*.class
+
+# VS Code settings
+.vscode/
